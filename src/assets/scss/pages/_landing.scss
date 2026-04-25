@@ -13,6 +13,46 @@
     }
 }
 
+// Feature alternating section
+.feature-block-title {
+    font-family: 'Avenir Next Thai Modern', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+}
+
+.feature-block-desc {
+    font-family: 'Avenir Next Thai Modern', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #000;
+    line-height: 1.5;
+}
+
+.feature-image-placeholder {
+    width: 100%;
+    min-width: 600px;
+    min-height: 600px;
+    background-color: #d9d9d9;
+    border-radius: 10px;
+}
+
+@include media-breakpoint-down(md) {
+    .feature-image-placeholder {
+        min-width: 100%;
+        min-height: 320px;
+    }
+
+    .feature-block-title,
+    .feature-block-desc {
+        font-size: 18px;
+    }
+}
+
 // Navbar
 #landing-navbar {
     position: relative;
@@ -48,6 +88,28 @@
 // CTA Section
 .section-cta {
     min-height: 350px;
+}
+
+.cta-heading {
+    font-family: 'Avenir Next Thai Modern', sans-serif;
+}
+
+.section-cta-lg {
+    min-height: 500px;
+}
+
+.section-cta-xl {
+    min-height: 750px;
+}
+
+.fs-60 {
+    font-size: 60px;
+}
+
+@include media-breakpoint-down(md) {
+    .fs-60 {
+        font-size: 32px;
+    }
 }
 
 // Footer
