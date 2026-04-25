@@ -1,0 +1,10 @@
+// WasteDot Landing Custom Styles
+// Brand-specific overrides for the custom landing page
+
+#landing-navbar {
+  background-color: var(--#{$prefix}white);
+
+  &[data-bs-theme="dark"] {
+    background-color: var(--#{$prefix}dark);
+  }
+}
