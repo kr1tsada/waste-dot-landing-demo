@@ -1,20 +1,11 @@
 'use client'
 
-import { useLayoutContext } from '@/context/useLayoutContext'
-import Link from 'next/link'
 import { useState } from 'react'
 import { Button, Container, Navbar, NavbarBrand, NavbarCollapse, NavbarToggle, NavLink } from 'react-bootstrap'
-import { TbContrast } from 'react-icons/tb'
 
 const navItems = ['Features', 'CTA']
 
 export default function Header() {
-  const { theme, updateSettings } = useLayoutContext()
-
-  const toggleTheme = () => {
-    updateSettings({ theme: theme === 'dark' ? 'light' : 'dark' })
-  }
-
   const [isCollapsed, setIsCollapsed] = useState(true)
 
   return (
@@ -22,12 +13,12 @@ export default function Header() {
       <Navbar expand="lg" className="py-2 sticky-top top-fixed" id="landing-navbar">
         <Container>
           <NavbarBrand className="auth-brand mb-0">
-            <Link href="/" className="logo-dark">
+            <a href="/" className="logo-dark">
               <span className="fw-bold fs-4">WasteDot</span>
-            </Link>
-            <Link href="/" className="logo-light">
+            </a>
+            <a href="/" className="logo-light">
               <span className="fw-bold fs-4">WasteDot</span>
-            </Link>
+            </a>
           </NavbarBrand>
 
           <NavbarToggle aria-controls="landing-custom-navbar" onClick={() => setIsCollapsed(!isCollapsed)} />
@@ -41,13 +32,13 @@ export default function Header() {
                 </li>
               ))}
             </ul>
-            <div>
-              <Button variant="link" className="btn-link btn-icon fw-semibold nav-link me-2" type="button" onClick={toggleTheme}>
-                <TbContrast className="fs-22" />
+            <div className="d-flex gap-2 align-items-center">
+              <Button variant="outline-dark" className="rounded-pill btn-sm">
+                ติดต่อฝ่ายขาย
               </Button>
-              <Link href="/auth-1/sign-up" className="btn btn-sm btn-light">
-                Get Started
-              </Link>
+              <Button variant="dark" className="rounded-pill btn-sm">
+                เข้าสู่ระบบ
+              </Button>
             </div>
           </NavbarCollapse>
         </Container>
