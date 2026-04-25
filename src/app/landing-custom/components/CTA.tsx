@@ -12,7 +12,7 @@ const CTA = () => {
             ในการจัดการขยะ
           </h3>
           <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
-            Sign Up Free
+            เริ่มต้นใช้งาน
           </Button>
         </div>
       </div>
