@@ -4,7 +4,25 @@
 #landing-navbar {
   background-color: var(--#{$prefix}white);
 
+  .landing-nav-links .nav-link {
+    color: var(--#{$prefix}dark);
+
+    &:hover,
+    &:focus {
+      color: var(--#{$prefix}primary);
+    }
+  }
+
   &[data-bs-theme="dark"] {
     background-color: var(--#{$prefix}dark);
+
+    .landing-nav-links .nav-link {
+      color: var(--#{$prefix}white);
+
+      &:hover,
+      &:focus {
+        color: var(--#{$prefix}primary);
+      }
+    }
   }
 }

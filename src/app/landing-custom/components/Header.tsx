@@ -32,7 +32,7 @@ export default function Header() {
 
           <NavbarToggle aria-controls="landing-custom-navbar" onClick={() => setIsCollapsed(!isCollapsed)} />
           <NavbarCollapse in={!isCollapsed} id="landing-custom-navbar">
-            <ul className="navbar-nav text-uppercase fw-bold gap-2 fs-sm mx-auto mt-2 mt-lg-0">
+            <ul className="navbar-nav text-uppercase fw-bold gap-2 fs-sm mx-auto mt-2 mt-lg-0 landing-nav-links">
               {navItems.map((item, idx) => (
                 <li className="nav-item" key={idx}>
                   <NavLink className="nav-link fs-xs" href={`#${item.toLowerCase()}`}>
