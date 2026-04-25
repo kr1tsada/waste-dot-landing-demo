@@ -26,17 +26,17 @@ export default function Header() {
             <ul className="navbar-nav text-uppercase fw-bold gap-2 fs-sm mx-auto mt-2 mt-lg-0 landing-nav-links">
               {navItems.map((item, idx) => (
                 <li className="nav-item" key={idx}>
-                  <NavLink className="nav-link fs-xs" href={`#${item.toLowerCase()}`}>
+                  <NavLink className="nav-link fs-18 fw-medium" href={`#${item.toLowerCase()}`}>
                     {item}
                   </NavLink>
                 </li>
               ))}
             </ul>
             <div className="d-flex gap-2 align-items-center">
-              <Button variant="outline-dark" className="rounded-pill btn-sm">
+              <Button variant="outline-dark" className="rounded-pill btn-sm fw-medium fs-18">
                 ติดต่อฝ่ายขาย
               </Button>
-              <Button variant="dark" className="rounded-pill btn-sm">
+              <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
                 เข้าสู่ระบบ
               </Button>
             </div>
