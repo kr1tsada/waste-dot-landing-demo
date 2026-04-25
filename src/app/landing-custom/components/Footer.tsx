@@ -14,55 +14,50 @@ const Footer = () => {
 
   const footerLinks: footerLinksType[] = [
     {
-      title: 'Product',
+      title: 'ผลิตภัณฑ์',
       links: [
-        { name: 'Features', url: '#features' },
-        { name: 'Pricing', url: '#' },
-        { name: 'API Docs', url: '#' },
-        { name: 'Integrations', url: '#' },
+        { name: 'โปรแกรมบัญชีขยะออนไลน์', url: '#' },
+        { name: 'ระบบจำแนกประเภทขยะจากภาพด้วย AI', url: '#' },
       ],
     },
     {
-      title: 'Company',
+      title: 'โซลูชัน',
       links: [
-        { name: 'About Us', url: '#' },
-        { name: 'Blog', url: '#' },
-        { name: 'Careers', url: '#' },
-        { name: 'Contact', url: '#' },
+        { name: 'ระบบจัดการระดับเมือง', url: '#' },
+        { name: 'เครื่องย่อยเศษอาหาร IoT', url: '#' },
+        { name: 'AI ผู้ช่วยคัดแยกสำหรับถังขยะ', url: '#' },
       ],
     },
     {
-      title: 'Legal',
+      title: 'เกี่ยวกับ',
       links: [
-        { name: 'Privacy Policy', url: '#' },
-        { name: 'Terms of Service', url: '#' },
-        { name: 'Cookie Policy', url: '#' },
+        { name: 'เวสต์ดอท', url: '#' },
+        { name: 'วิจัยและพัฒนา', url: '#' },
+        { name: 'ความร่วมมือ', url: '#' },
+      ],
+    },
+    {
+      title: 'ข้อกำหนดและเงื่อนไขการใช้งานทั่วไป',
+      links: [
+        { name: 'ข้อกำหนดและเงื่อนไข', url: '#' },
+        { name: 'นโยบายความเป็นส่วนตัว', url: '#' },
+        { name: 'วิธีใช้งาน', url: '#' },
       ],
     },
   ]
 
   return (
     <footer className="section-custom section-footer pb-2">
-      <Container>
+      <Container className="footer-container">
         <Row className="g-4 justify-content-between">
           <div className="col-lg-3">
-            <span className="fw-bold fs-4 text-white">WasteDot</span>
-            <p className="mt-3 fs-sm">
-              Smart waste management solutions for a cleaner, more sustainable world.
-            </p>
-            <div className="d-flex gap-2 mt-4 mb-2">
-              {socialLinks.map(({ icon: Icon, title, url }, idx) => (
-                <Link href={url} className="btn btn-sm btn-icon rounded-circle btn-dark" title={title} key={idx}>
-                  <Icon className="fs-sm" />
-                </Link>
-              ))}
-            </div>
+            <span className="fw-bold fs-4">WasteDot</span>
           </div>
-          <Col lg={8} xxl={7}>
+          <Col lg={9}>
             <Row className="g-4">
               {footerLinks.map((section, index) => (
-                <Col key={index} xs={6} md={4}>
-                  <h5 className="text-white mb-4 ps-2">{section.title}</h5>
+                <Col key={index} xs={6} md={3}>
+                  <h5 className="mb-4 ps-2">{section.title}</h5>
                   <ul className="nav flex-column">
                     {section.links.map((link, i) => (
                       <li className="nav-item" key={i}>
@@ -77,11 +72,11 @@ const Footer = () => {
             </Row>
           </Col>
         </Row>
-        <Row className="mt-5">
-          <Col xs={12} className="text-center">
-            <p className="mb-4">
-              &copy; {currentYear} WasteDot. All rights reserved.
-            </p>
+      </Container>
+      <Container>
+        <Row className="mt-2">
+          <Col xs={12} className="text-left">
+            <p className="mb-4">WasteDot &copy; {currentYear}</p>
           </Col>
         </Row>
       </Container>

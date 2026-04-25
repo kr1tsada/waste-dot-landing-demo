@@ -7,7 +7,7 @@ import Footer from './components/Footer'
 export const metadata: Metadata = { title: 'WasteDot' }
 
 const LandingCustom = () => (
-  <div className="bg-body-secondary">
+  <div id="landing-custom" className="bg-body-secondary">
     <Header />
     <CTA />
     <Features />
