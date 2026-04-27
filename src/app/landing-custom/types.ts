@@ -12,6 +12,11 @@ export type footerLinksType = {
   }[]
 }
 
+export type navLinksType = {
+  title: string
+  links: { name: string; url: string }[]
+}
+
 export type socialLinksType = {
   title: string
   icon: IconType

@@ -4,12 +4,38 @@
 #landing-navbar {
   background-color: var(--#{$prefix}white);
 
+  .auth-brand span {
+    color: #000;
+  }
+
   .landing-nav-links .nav-link {
     color: var(--#{$prefix}dark);
 
     &:hover,
     &:focus {
       color: var(--#{$prefix}primary);
+    }
+
+    &.dropdown-toggle::after {
+      display: none;
+    }
+  }
+
+  .dropdown-menu {
+    border: none;
+    box-shadow: $box-shadow;
+    font-family: 'Avenir Next Thai Modern', sans-serif;
+    border-radius: $border-radius;
+
+    .dropdown-item {
+      font-size: 15px;
+      font-weight: 500;
+      color: #000;
+
+      &:hover {
+        color: $primary;
+        background-color: transparent;
+      }
     }
   }
 
@@ -25,6 +51,20 @@
       }
     }
   }
+}
+
+.cta-link {
+  font-family: 'Avenir Next Thai Modern', sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.section-heading {
+  font-family: 'Avenir Next Thai Modern', sans-serif;
 }
 
 #landing-custom {

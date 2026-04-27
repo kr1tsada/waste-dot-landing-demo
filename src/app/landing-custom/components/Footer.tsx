@@ -51,7 +51,7 @@ const Footer = () => {
       <Container className="footer-container">
         <Row className="g-4 justify-content-between">
           <div className="col-lg-3">
-            <span className="fw-bold fs-4">WasteDot</span>
+            <img src="/images/waste-dot-logo.webp" alt="WasteDot" height={28} />
           </div>
           <Col lg={9}>
             <Row className="g-4">
