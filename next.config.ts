@@ -6,7 +6,12 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/',
-        destination: '/dashboard',
+        destination: '/landing-custom',
+        permanent: false,
+      },
+      {
+        source: '/((?!landing-custom|_next|images|fonts|favicon).*)',
+        destination: '/landing-custom',
         permanent: false,
       },
     ];
