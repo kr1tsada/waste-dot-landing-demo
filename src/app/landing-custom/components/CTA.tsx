@@ -1,5 +1,6 @@
 import ctaImg from '@/assets/images/stock/small-8.jpg'
-import { Button } from 'react-bootstrap'
+import { ChevronRight } from 'lucide-react'
+import { Button, Col, Row } from 'react-bootstrap'
 
 const CTA = () => {
   return (
@@ -11,9 +12,16 @@ const CTA = () => {
             <br />
             ในการจัดการขยะ
           </h3>
-          <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
-            เริ่มต้นใช้งาน
-          </Button>
+          <Row>
+            <Col className="d-flex align-items-center gap-3">
+              <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
+                เริ่มต้นใช้งาน
+              </Button>
+              <a href="#" className="cta-link text-white fs-18 d-inline-flex align-items-center gap-1">
+                เรียนรู้ Wastedot Accounting โปรแกรมบัญชีขยะออนไลน์ <ChevronRight size={18} />
+              </a>
+            </Col>
+          </Row>
         </div>
       </div>
     </section>
