@@ -14,7 +14,7 @@ const CTA = () => {
           </h3>
           <Row>
             <Col className="d-flex align-items-center gap-3">
-              <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
+              <Button variant="black" className="rounded-pill btn-sm fw-medium fs-18">
                 เริ่มต้นใช้งาน
               </Button>
               <a href="#" className="cta-link text-white fs-18 d-inline-flex align-items-center gap-1">

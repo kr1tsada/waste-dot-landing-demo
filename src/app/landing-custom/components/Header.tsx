@@ -81,7 +81,7 @@ export default function Header() {
               <Button variant="outline-dark" className="rounded-pill btn-sm fw-medium fs-18">
                 ติดต่อฝ่ายขาย
               </Button>
-              <Button variant="dark" className="rounded-pill btn-sm fw-medium fs-18">
+              <Button variant="black" className="rounded-pill btn-sm fw-medium fs-18">
                 เข้าสู่ระบบ
               </Button>
             </div>
