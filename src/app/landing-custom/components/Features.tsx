@@ -34,7 +34,7 @@ const Features = () => (
   <section className="section-custom" id="features">
     <Row>
       <Col xs={12} className="text-center text-black">
-        <h2 className="section-heading mt-3 fs-36 fw-bold mb-5">สำรวจฟีเจอร์ใน WasteDot</h2>
+        <h2 className="section-heading mt-3 fs-36 fw-bold mb-5">สำรวจฟีเจอร์ใน Wastedot</h2>
       </Col>
     </Row>
     <Container>
